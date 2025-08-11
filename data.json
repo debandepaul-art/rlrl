@@ -1,0 +1,114 @@
+{
+  "teams": [
+    {
+      "id": "bds",
+      "name": "Team BDS",
+      "colors": [
+        "#0f172a",
+        "#00A8E8"
+      ],
+      "bio": "Organisation suisse, champion RLCS Worlds 2024.",
+      "nextMatch": "À définir",
+      "logo": "assets/bds.png"
+    },
+    {
+      "id": "dignitas",
+      "name": "Dignitas",
+      "colors": [
+        "#000000",
+        "#FFD100"
+      ],
+      "bio": "Organisation historique fondée en 2003, multiple titres.",
+      "nextMatch": "À définir",
+      "logo": "assets/dignitas.png"
+    },
+    {
+      "id": "falcons",
+      "name": "Team Falcons",
+      "colors": [
+        "#0b132b",
+        "#6fffe9"
+      ],
+      "bio": "Organisation MENA performante sur RL.",
+      "nextMatch": "À définir",
+      "logo": "assets/falcons.png"
+    },
+    {
+      "id": "fut",
+      "name": "FUT Esports",
+      "colors": [
+        "#0f172a",
+        "#22d3ee"
+      ],
+      "bio": "Organisation turque active RL.",
+      "nextMatch": "À définir",
+      "logo": "assets/fut.png"
+    },
+    {
+      "id": "furia",
+      "name": "FURIA",
+      "colors": [
+        "#111111",
+        "#ffffff"
+      ],
+      "bio": "Organisation brésilienne polyvalente.",
+      "nextMatch": "À définir",
+      "logo": "assets/furia.png"
+    },
+    {
+      "id": "gentlemates",
+      "name": "Gentle Mates",
+      "colors": [
+        "#111827",
+        "#ff4d8d"
+      ],
+      "bio": "Organisation française fondée par Gotaga, Squeezie, Brawks.",
+      "nextMatch": "À définir",
+      "logo": "assets/gentlemates.png"
+    },
+    {
+      "id": "kc",
+      "name": "Karmine Corp",
+      "colors": [
+        "#0a0a0a",
+        "#00a8ff"
+      ],
+      "bio": "Organisation FR, forte fanbase, titres RLCS.",
+      "nextMatch": "À définir",
+      "logo": "assets/kc.png"
+    },
+    {
+      "id": "nrg",
+      "name": "NRG",
+      "colors": [
+        "#000000",
+        "#ffffff"
+      ],
+      "bio": "Organisation NA, championne du monde 2019.",
+      "nextMatch": "À définir",
+      "logo": "assets/nrg.png"
+    },
+    {
+      "id": "teamsecret",
+      "name": "Team Secret",
+      "colors": [
+        "#000000",
+        "#ffffff"
+      ],
+      "bio": "Organisation internationale.",
+      "nextMatch": "À définir",
+      "logo": "assets/teamsecret.png"
+    },
+    {
+      "id": "vitality",
+      "name": "Team Vitality",
+      "colors": [
+        "#000000",
+        "#F8D200"
+      ],
+      "bio": "Organisation française, champions du monde 2019 & 2023.",
+      "nextMatch": "À définir",
+      "logo": "assets/vitality.png"
+    }
+  ]
+}
